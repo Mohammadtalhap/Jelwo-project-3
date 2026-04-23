@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Jelwo</title>
+</head>
+
+<body>
+
+    <header id="mainHeader" class="fixed top-0 left-0 z-50 w-full">
+
+        <div id="headerTop"
+            class="header-top w-full flex justify-between px-22 py-4 border-b-2 border-gray-300 bg-white overflow-hidden transition-all duration-300 ease-in-out max-h-[100px] opacity-100">
+
+            <!-- Top Left -->
+            <div class="header-top-left flex items-center">
+                <div class="img-wrapper h-10 w-33 flex items-center pr-8 border-r-1 border-black/20">
+                    <img src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+                        alt="">
+                </div>
+                <p class="pl-8 text-lg text-[#808080] font-normal text-black-200">Free UK standard delivery on all
+                    orders.</p>
+            </div>
+
+            <!-- Top Right -->
+            <div class="header-top-right flex items-center gap-8">
+                <div class="search-area w-90 flex justify-between border-1 border-gray-300 rounded-full px-5 py-3">
+                    <input class="outline-none" id="searchInput" type="text" placeholder="Search product..">
+                    <span><i class="fa-solid fa-magnifying-glass text-gray-500"></i></span>
+                </div>
+                <a href="" class="header-icon-1 group/link1 transition duration-300 hover:text-[#a77f66]"><i class="fa-solid fa-user-plus text-gray-500 transition duration-300 group-hover/link1:text-[#a77f66]"></i></a>
+                <a href="" class="header-icon-2 group/link2 transition duration-300 hover:text-[#a77f66]"><i class="fa-solid fa-heart-circle-plus text-gray-500 transition duration-300 group-hover/link2:text-[#a77f66]"></i> (<span id="wishlistCount" class="">0</span>)
+                </a>
+                <a href="" class="header-icon-3 group/link3 transition duration-300 hover:text-[#a77f66]"><i class="fa-solid fa-bag-shopping text-gray-500 transition duration-300 group-hover/link3:text-[#a77f66]"></i>(<span id="cartCount">0</span>)</a>
+            </div>
+        </div>
+
+        <div id="mainNavbar"
+            class="navbar relative w-full flex justify-between px-22 py-3 font-semibold bg-white transition-all duration-300 ease-in-out max-h-[80px] opacity-100">
+            <!-- navbar left -->
+            <div class="navbar-left">
+                <i class="fa-solid fa-headset fa-xl text-[#bb7f66]"></i> (220) 123 456 7890
+            </div>
+            <!-- navbar middle -->
+            <div class="navbar-middle flex gap-8 text-sm">
+
+                <div class="home-wrapper group/home">
+                    <a class="transition-all duration-500 group-hover/home:underline group-hover/home:underline-offset-4 group-hover/home:text-[#a77f66]"
+                        href="index.html">HOME <i class="fa-solid fa-angle-down"></i></a>
+                    <div
+                        class="absolute left-0 top-full w-full opacity-0 invisible translate-y-5 pointer-events-none transition-all duration-300 ease-in-out group-hover/home:opacity-100 group-hover/home:visible group-hover/home:translate-y-0 group-hover/home:pointer-events-auto z-50">
+
+                        <div class="absolute top-0 left-0 h-3 w-full -translate-y-3"></div>
+                        <div
+                            class="home-btn-section grid grid-cols-6 gap-7 text-center px-22 py-10 inset-shadow-sm/20 bg-white">
+                            <a href="" class="sixth-home group/link">
+                                <div class="img-wrapper relative overflow-hidden">
+                                    <img class="h-full w-full object-cover transition duration-500 hover:scale-110"
+                                        src="https://jelwo.myshopify.com/cdn/shop/files/home6.jpg?v=1750230396&width=352"
+                                        alt="6th home img">
+                                    <span
+                                        class="absolute top-2 -left-6 rotate-[-45deg] text-white font-medium bg-[#05ad01] px-8">New</span>
+                                </div>
+                                <p class="mt-2 font-medium text-[#858584] group-hover/link:text-black/80">06 Classic
+                                    jewelry
+                                </p>
+                            </a>
+                            <a href="" class="first-home group/link">
+                                <div class="img-wrapper overflow-hidden">
+                                    <img class="h-full w-full object-cover transition duration-500 hover:scale-110"
+                                        src="https://jelwo.myshopify.com/cdn/shop/files/demo-menu-banner-1.jpg?v=1746178520&width=352"
+                                        alt="1st home img">
+                                </div>
+                                <p class="mt-2 font-medium text-[#858584] group-hover/link:text-black/80">01 Unique
+                                    jewelry
+                                </p>
+                            </a>
+                            <a href="" class="second-home group/link">
+                                <div class="img-wrapper overflow-hidden">
+                                    <img class="h-full w-full object-cover transition duration-500 hover:scale-110"
+                                        src="https://jelwo.myshopify.com/cdn/shop/files/demo-menu-banner-2.jpg?v=1746178520&width=352"
+                                        alt="2nd home img">
+                                </div>
+                                <p class="mt-2 font-medium text-[#858584] group-hover/link:text-black/80">02 Modern
+                                    jewelry
+                                </p>
+                            </a>
+                            <a href="" class="third-home group/link">
+                                <div class="img-wrapper overflow-hidden">
+                                    <img class="h-full w-full object-cover transition duration-500 hover:scale-110"
+                                        src="https://jelwo.myshopify.com/cdn/shop/files/demo-menu-banner-3.jpg?v=1746178520&width=352"
+                                        alt="3rd home img">
+                                </div>
+                                <p class="mt-2 font-medium text-[#858584] group-hover/link:text-black/80">03 Traditional
+                                    jewelry</p>
+                            </a>
+                            <a href="" class="forth-home group/link">
+                                <div class="img-wrapper overflow-hidden">
+                                    <img class="h-full w-full object-cover transition duration-500 hover:scale-110"
+                                        src="https://jelwo.myshopify.com/cdn/shop/files/demo-menu-banner-4.jpg?v=1746178520&width=352"
+                                        alt="4th home img">
+                                </div>
+                                <p class="mt-2 font-medium text-[#858584] group-hover/link:text-black/80">04 Luxury
+                                    jewelry
+                                </p>
+                            </a>
+                            <a href="" class="fifth-home group/link">
+                                <div class="img-wrapper overflow-hidden">
+                                    <img class="h-full w-full object-cover transition duration-500 hover:scale-110"
+                                        src="https://jelwo.myshopify.com/cdn/shop/files/demo-menu-banner-5.jpg?v=1746178520&width=352"
+                                        alt="5th home img">
+                                </div>
+                                <p class="mt-2 font-medium text-[#858584] group-hover/link:text-black/80">05 Elegant
+                                    jewelry
+                                </p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shop-wrapper group/shop">
+                    <a class="transition-all duration-500 group-hover/shop:underline group-hover/shope:underline-offset-4 group-hover/shop:text-[#a77f66]"
+                        href="shop.html">SHOP <i class="fa-solid fa-angle-down"></i></a>
+
+                    <div class="absolute left-0 top-full w-full opacity-0 invisible pointer-events-none translate-y-5 transition-all duration-300 ease-in-out group-hover/shop:opacity-100 group-hover/shop:visible group-hover/shop:pointer-events-auto group-hover/shop:translate-y-0 z-50">
+
+                        <div class="absolute top-0 left-0 h-3 w-full -translate-y-3"></div>
+                        <div class="shop-btn-section w-screen grid grid-cols-5 px-22 py-10 inset-shadow-sm/20 bg-white">
+                            <div class="1st-sec leading-9 border-r-1 border-black/10">
+                                <h2 class="font-medium ">Earrings</h2>
+                                <ul class="text-black/80">
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown Sunglasses</li>
+                                    <li>Bucket Shoes</li>
+                                    <li>Lamond rashmi ring</li>
+                                    <li>Floral gold bangle</li>
+                                    <li>Glitter diamond ring</li>
+                                </ul>
+                            </div>
+                            <div class="2nd-sec leading-9 border-r-1 border-black/10 px-6">
+                                <h2 class="font-medium ">Necklace</h2>
+                                <ul class="text-black/80">
+                                    <li>Rose gold rings</li>
+                                    <li>Brown sunglasses</li>
+                                    <li>Bucket Shoes</li>
+                                    <li>Color print sandal</li>
+                                    <li>Floral gold bangle</li>
+                                    <li>Simple pearl earrings</li>
+                                </ul>
+                            </div>
+                            <div class="3rd-sec leading-9 border-r-1 border-black/10 px-6">
+                                <h2 class="font-medium ">Rings</h2>
+                                <ul class="text-black/80">
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown Sunglasses</li>
+                                    <li>Dark sunglasses</li>
+                                    <li>Half sleeve t-shirt</li>
+                                    <li>Formal shirt</li>
+                                    <li>Gold nose pin</li>
+                                </ul>
+                            </div>
+                            <div class="4th-sec leading-9 px-6">
+                                <h2 class="font-medium ">Bracelets</h2>
+                                <ul class="text-black/80">
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown Sunglasses</li>
+                                    <li>Formal Shoes</li>
+                                    <li>Formal shirt</li>
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown Sunglasses</li>
+                                </ul>
+                            </div>
+                            <div class="5th-sec">
+                                <div class="img-wrapper flex justify-center">
+                                    <img class="h-65"
+                                        src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-menu-banner.jpg?v=1742635152&width=352"
+                                        alt="shop-box-img">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="products-wrapper group/products">
+                    <a class="transition-all duration-500 group-hover/products:underline group-hover/products:underline-offset-4 group-hover/products:text-[#a77f66]" href="shop.html">PRODUCTS <i class="fa-solid fa-angle-down"></i></a>
+
+                    <div class="absolute left-0 top-full w-full opacity-0 invisible pointer-events-none translate-y-5 transition-all duration-300 ease-in-out group-hover/products:opacity-100 group-hover/products:visible group-hover/products:pointer-events-auto group-hover/products:translate-y-0 z-50">
+
+                        <div class="absolute top-0 left-0 h-3 w-full -translate-y-3"></div>
+                        <div class="shop-btn-section w-screen grid grid-cols-6 px-22 py-10 inset-shadow-sm/20 bg-white">
+
+                            <div class="1st-sec leading-9 border-r-1 border-black/10">
+                                <h2 class="font-medium ">Earrings</h2>
+                                <ul class="text-black/80">
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown Sunglasses</li>
+                                    <li>Bucket Shoes</li>
+                                    <li>Lamond rashmi ring</li>
+                                    <li>Floral gold bangle</li>
+                                    <li>Glitter diamond ring</li>
+                                </ul>
+                            </div>
+                            <div class="2nd-sec leading-9 border-r-1 border-black/10 px-6">
+                                <h2 class="font-medium ">Necklace</h2>
+                                <ul class="text-black/80">
+                                    <li>Rose gold rings</li>
+                                    <li>Brown sunglasses</li>
+                                    <li>Bucket Shoes</li>
+                                    <li>Color print sandal</li>
+                                    <li>Floral gold bangle</li>
+                                    <li>Simple pearl earrings</li>
+                                </ul>
+                            </div>
+                            <div class="3rd-sec leading-9 border-r-1 border-black/10 px-6">
+                                <h2 class="font-medium ">Rings</h2>
+                                <ul class="text-black/80">
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown Sunglasses</li>
+                                    <li>Dark sunglasses</li>
+                                    <li>Half sleeve t-shirt</li>
+                                    <li>Formal shirt</li>
+                                    <li>Gold nose pin</li>
+                                </ul>
+                            </div>
+                            <div class="4th-sec leading-9 px-6">
+                                <h2 class="font-medium ">Bracelets</h2>
+                                <ul class="text-black/80">
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown Sunglasses</li>
+                                    <li>Formal Shoes</li>
+                                    <li>Formal shirt</li>
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown Sunglasses</li>
+                                </ul>
+                            </div>
+                            <div class="5th-sec col-span-2 h-full w-full">
+                                <div class="swiper-box relative h-full w-full flex flex-col px-10 py-1">
+                                    <h2 class="text-black text-lg font-medium">Popular collection</h2>
+                                    <div class="swiper nav-popular-swiper h-full w-full">
+                                        <div class="swiper-wrapper">
+                                            <!-- Slide 1 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-36.jpg?v=1741666478&width=300" alt="rashmi ring">
+                                                    <p class="text-black/70">From Rs. 12.00</p>
+                                                </div>
+                                            </div>
+                                            <!-- Slide 2 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-21.jpg?v=1741607520&width=300" alt="flower rose pin">
+                                                    <p class=" text-black/70">Rs. 12.00</p>
+                                                </div>
+                                            </div>
+                                            <!-- Slide 3 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-56.jpg?v=1741670785&width=300" alt="gold ring">
+                                                    <p class=" text-black/70">From Rs. 22.00 <span class="line-through">Rs. 40.00</span></p>
+                                                </div>
+                                            </div>
+                                            <!-- Slide 4 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-11.jpg?v=1741605562&width=300" alt="flower pendant">
+                                                    <p class=" text-black/70">Rs. 22.00</p>
+                                                </div>
+                                            </div>
+                                            <!-- Slide 5 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-6.jpg?v=1741603703&width=300" alt="pearl earrings">
+                                                    <p class=" text-black/70">From Rs. 15.00 <span class="line-through">Rs. 20.00</span></p>
+                                                </div>
+                                            </div>
+                                            <!-- Slide 6 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-1.jpg?v=1741601512&width=300" alt="sherbi ring">
+                                                    <p class=" text-black/70">From Rs. 26.00 <span class="line-through">Rs. 30.00</span></p>
+                                                </div>
+                                            </div>
+                                            <!-- Slide 7 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-31.jpg?v=1741665663&width=300" alt="floral gold bangle">
+                                                    <p class=" text-black/70">From Rs. 28.00</p>
+                                                </div>
+                                            </div>
+                                            <!-- Slide 8 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-16.jpg?v=1741606634&width=300" alt="twister bangle">
+                                                    <p class=" text-black/70">From Rs. 28.00 <span class="line-through">Rs. 35.00</span></p>
+                                                </div>
+                                            </div>
+                                            <!-- Slide 9 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-41.jpg?v=1741667580&width=300" alt="modish bracelet">
+                                                    <p class=" text-black/70">From Rs. 17.00 <span class="line-through">Rs. 39.00</span></p>
+                                                </div>
+                                            </div>
+                                            <!-- Slide 10 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-26.jpg?v=1741608272&width=300" alt="diamond rings">
+                                                    <p class=" text-black/70">From Rs. 10.00 <span class="line-through">Rs. 39.00</span></p>
+                                                </div>
+                                            </div>
+                                            <!-- Slide 10 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-46.jpg?v=1741668328&width=300" alt="drop earrings">
+                                                    <p class=" text-black/70">From Rs. 15.00 <span class="line-through">Rs. 44.00</span></p>
+                                                </div>
+                                            </div>
+                                            <!-- Slide 11 -->
+                                            <div class="swiper-slide">
+                                                <div class="swiper-content mt-6 flex flex-col items-center gap-5">
+                                                    <img class="h-50 border-1 border-black/20" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-pro-51.jpg?v=1741668863&width=300" alt="flower jumkha">
+                                                    <p class=" text-black/70">From Rs. 18.00 <span class="line-through">Rs. 50.00</span></p>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="swiper-navigation !absolute !top-5 !right-10 !m-0 !flex !gap-2">
+                                        <div class="swiper-button-prev remove-svg nav-popular-prev !static"><i class="fa-solid fa-arrow-left text-black"></i></div>
+                                        <div class="h-6 w-[1px] bg-black/10 absolute left-1/2 -top-3"></div>
+                                        <div class="swiper-button-next remove-svg nav-popular-next !static"><i class="fa-solid fa-arrow-right text-black"></i></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blog-wrapper"><a href="">BLOG</a></div>
+
+                <div class="pages-wrapper group/pages relative">
+                    <a class="transition-all duration-500 group-hover/pages:underline group-hover/pages:underline-offset-4 group-hover/pages:text-[#a77f66]" href="">PAGES <i class="fa-solid fa-angle-down"></i></a>
+
+                    <div class="pages-down absolute left-0 top-10 opacity-0 invisible pointer-events-none translate-y-5 transition-all duration-300 ease-in-out group-hover/pages:opacity-100 group-hover/pages:visible group-hover/pages:translate-y-0 group-hover/pages:pointer-events-auto z-50">
+
+                        <div class="absolute top-0 left-0 h-4 w-full -translate-y-4"></div>
+                        <div class="pages-down-section bg-white inset-shadow-sm/20 px-8 py-9">
+                            <ul class="w-40 tracking-wider text-black/70 flex flex-col gap-3">
+                                <li class="group/about relative transition duration-500 hover:text-[#a77f66]">
+                                    <a href="" class="flex items-center">About Us <i class="fa-solid fa-angle-right absolute right-0"></i></a>
+                                    <!-- On Hover on ABOUT -->
+                                    <div class="about-us-small-box absolute -top-1 left-48 opacity-0 invisible pointer-events-none translate-y-3 transition-all duration-300 ease-in-out group-hover/about:opacity-100 group-hover/about:visible group-hover/about:translate-y-0 group-hover/about:pointer-events-auto z-60">
+                                        <div class="absolute inset-0 h-10 w-8 -translate-x-8 -translate-y-1"></div>
+                                        <ul class="w-40 tracking-wider text-black/70 flex flex-col gap-3 shadow-sm/20 bg-white p-6">
+                                            <li class="transition duration-500 hover:text-[#a77f66]"><a href="" class="">About us</a></li>
+                                            <li class="transition duration-500 hover:text-[#a77f66]"><a href="" class="">About us 2</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="group/contact relative transition duration-500 hover:text-[#a77f66]">
+                                    <a href="" class="flex items-center">Contact <i class="fa-solid fa-angle-right absolute right-0"></i></a>
+                                    <!-- On Hover on CONTACT -->
+                                    <div class="contact-small-box absolute -top-1 left-48 opacity-0 invisible pointer-events-none translate-y-3 transition-all duration-300 ease-in-out group-hover/contact:opacity-100 group-hover/contact:visible group-hover/contact:translate-y-0 group-hover/contact:pointer-events-auto z-60">
+                                        <div class="absolute inset-0 h-10 w-8 -translate-x-8 -translate-y-1"></div>
+                                        <ul class="w-40 tracking-wider text-black/70 flex flex-col gap-3 shadow-sm/20 bg-white p-6">
+                                            <li class="transition duration-500 hover:text-[#a77f66]"><a href="" class="">Contact</a></li>
+                                            <li class="transition duration-500 hover:text-[#a77f66]"><a href="" class="">Contact 2</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="transition duration-500 hover:text-[#a77f66]"><a href="" class="">Faq's</a></li>
+                                <li class="transition duration-500 hover:text-[#a77f66]"><a href="" class="">Privacy Policy</a></li>
+                                <li class="transition duration-500 hover:text-[#a77f66]"><a href="" class="">Refund Policy</a></li>
+                                <li class="transition duration-500 hover:text-[#a77f66]"><a href="" class="">Store Location</a></li>
+                                <li class="transition duration-500 hover:text-[#a77f66]"><a href="" class="">Shipping & Returns</a></li>
+                                <li class="transition duration-500 hover:text-[#a77f66]"><a href="" class="">Terms & Conditions</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- navbar right -->
+            <div class="navbar-right flex items-center gap-3">
+                <i class="fa-regular fa-house fa-lg text-[#bb7f66]"></i>
+                <span>FREE TRY AT HOME</span>
+            </div>
+        </div>
+
+    </header>
+
+    <main class="mt-34">
+
+        <div class="relative w-full">
+            <img class="h-40 w-full object-cover" src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-3-breadcrumb.jpg?v=1742473987&width=1920" alt="title bg">
+            <h1 class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-5xl font-semibold text-white">Shop</h1>
+        </div>
+
+        <div class="mt-15 mx-20">
+            <div class="grid grid-cols-4 gap-8">
+                <div class="">
+                    <h2 class="text-2xl font-semibold">Categories</h2>
+                    <div id="categoryFilters" class="flex flex-wrap gap-3 mt-5">
+                        <button class="category-btn flex justify-center items-center px-4 py-2 rounded-full border border-gray-300 text-sm font-medium transition-all duration-300 hover:bg-black hover:text-white bg-black text-white border-black cursor-pointer" data-category="all">All</button>
+                        <button class="category-btn flex justify-center items-center px-4 py-2 rounded-full border border-gray-300 text-sm font-medium transition-all duration-300 hover:bg-black hover:text-white cursor-pointer" data-category="bestSellers">Best Sellers</button>
+                        <button class="category-btn flex justify-center items-center px-4 py-2 rounded-full border border-gray-300 text-sm font-medium transition-all duration-300 hover:bg-black hover:text-white cursor-pointer" data-category="trendingProducts">Trending Products</button>
+                        <button class="category-btn flex justify-center items-center px-4 py-2 rounded-full border border-gray-300 text-sm font-medium transition-all duration-300 hover:bg-black hover:text-white cursor-pointer" data-category="gold">Gold</button>
+                        <button class="category-btn flex justify-center items-center px-4 py-2 rounded-full border border-gray-300 text-sm font-medium transition-all duration-300 hover:bg-black hover:text-white cursor-pointer" data-category="bangles">Bangles</button>
+                        <button class="category-btn flex justify-center items-center px-4 py-2 rounded-full border border-gray-300 text-sm font-medium transition-all duration-300 hover:bg-black hover:text-white cursor-pointer" data-category="bracelets">Bracelets</button>
+                        <button class="category-btn flex justify-center items-center px-4 py-2 rounded-full border border-gray-300 text-sm font-medium transition-all duration-300 hover:bg-black hover:text-white cursor-pointer" data-category="chains">Chains</button>
+                        <button class="category-btn flex justify-center items-center px-4 py-2 rounded-full border border-gray-300 text-sm font-medium transition-all duration-300 hover:bg-black hover:text-white cursor-pointer" data-category="earrings">Earrings</button>
+                        <button class="category-btn flex justify-center items-center px-4 py-2 rounded-full border border-gray-300 text-sm font-medium transition-all duration-300 hover:bg-black hover:text-white cursor-pointer" data-category="pendants">Pendants</button>
+                        <button class="category-btn flex justify-center items-center px-4 py-2 rounded-full border border-gray-300 text-sm font-medium transition-all duration-300 hover:bg-black hover:text-white cursor-pointer" data-category="rings">Rings</button>
+                        <button class="category-btn flex justify-center items-center px-4 py-2 rounded-full border border-gray-300 text-sm font-medium transition-all duration-300 hover:bg-black hover:text-white cursor-pointer" data-category="jhumkhas">Jhumkhas</button>
+                        <button id="clearFiltersBtn" class="flex justify-center items-center px-4 py-2 rounded-full border border-red-300 text-sm font-medium transition-all duration-300 hover:bg-red-500 hover:text-white bg-white text-red-500 cursor-pointer">Clear Filters</button>
+                    </div>
+                </div>
+
+                <div class="col-span-3">
+                    <!-- Title and sort by btn -->
+                    <div class="products-title w-full flex justify-between items-center mb-5">
+                        <h2 class="text-2xl font-bold">Products</h2>
+                        <div class="flex items-center gap-3">
+                            <h3 class="text-lg font-medium">Sort By :</h3>
+                            <select class="text-gray-500 outline-none" name="sorting" id="sortSelect">
+                                <option value="default">Best Selling</option>
+                                <option value="low-high">Price: Low to High</option>
+                                <option value="high-low">Price: HIgh to Low</option>
+                                <option value="a-z">Name: A to Z</option>
+                                <option value="z-a">Name: Z to A</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="productCards" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-8">
+                        <!-- Products will render here -->
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+    </main>
+
+    <footer class="mt-15 bg-[#f8f4f1]">
+
+        <div class="footer-top grid grid-cols-6 px-25 py-20">
+
+            <div class="col-span-2 leading-8">
+                <img class="h-8 w-33 mb-8 cursor-pointer"
+                    src="https://jelwo.myshopify.com/cdn/shop/files/jewelry-4-logo.png?v=1744805986&width=352"
+                    alt="jelwo">
+                <a href="" class="flex gap-2">
+                    <div class="icon-wrapper text-[#a77f66]"><i class="fa-solid fa-location-dot"></i></div>
+                    <span class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">55 East 10th
+                        street, new york,<br> ny 10003, united states</span>
+                </a>
+                <a href="" class="flex gap-2">
+                    <div class="icon-wrapper text-[#a77f66]"><i class="fa-solid fa-phone"></i></div>
+                    <span class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">+ (220) 123
+                        456 7890</span>
+                </a>
+                <a href="" class="flex gap-2">
+                    <div class="icon-wrapper text-[#a77f66]"><i class="fa-solid fa-envelope"></i></div>
+                    <span
+                        class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">demo123546@gmail.com</span>
+                </a>
+            </div>
+            <div class="col-span-1 flex flex-col gap-5">
+                <h2 class="text-[#a77f66] font-semibold text-xl tracking-tight">Information</h2>
+                <div class="wrapper flex flex-col gap-1">
+                    <a href="" class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">About
+                        Us</a>
+                    <a href="" class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">Contact
+                        Us</a>
+                    <a href="" class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">Faq's</a>
+                    <a href="" class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">News</a>
+                </div>
+            </div>
+            <div class="col-span-1 flex flex-col gap-5">
+                <h2 class="text-[#a77f66] font-semibold text-xl tracking-tight">Privacy & terms</h2>
+                <div class="wrapper flex flex-col gap-1">
+                    <a href="" class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">Privacy
+                        policy</a>
+                    <a href="" class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">Refund
+                        policy</a>
+                    <a href="" class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">Shipping
+                        & return</a>
+                    <a href="" class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">Terms &
+                        condition</a>
+                </div>
+            </div>
+            <div class="col-span-1 flex flex-col gap-5">
+                <h2 class="text-[#a77f66] font-semibold text-xl tracking-tight">Category</h2>
+                <div class="wrapper flex flex-col gap-1">
+                    <a href="" class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">Rings</a>
+                    <a href=""
+                        class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">Earring</a>
+                    <a href=""
+                        class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">Pendant</a>
+                    <a href=""
+                        class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">Necklaces</a>
+                    <a href=""
+                        class="font-medium text-[#868585] transition duration-500 hover:text-[#a77f66]">Bracelets</a>
+                </div>
+            </div>
+            <div class="col-span-1 flex flex-col gap-5">
+                <h2 class="text-[#a77f66] font-semibold text-xl tracking-tight">Visit store</h2>
+                <div class="wrapper flex flex-col gap-1">
+                    <span class="font-medium text-[#868585]">Mon - Sat: 10am - 11am</span>
+                    <span class="font-medium text-[#868585]">Sun: 10am - 4pm</span>
+                    <span class="font-medium text-[#868585]">7 Days a week</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom w-full flex px-25 pb-20">
+            <!-- Brands logo box -->
+            <div class="brands-logo flex gap-2">
+                <a href=""
+                    class="fb-wrapper text-[#808080] size-12 border-2 border-[#e6e6e5] rounded-full flex justify-center items-center transition duration-500 hover:bg-[#a77f66] hover:text-white">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href=""
+                    class="x-wrapper text-[#808080] size-12 border-2 border-[#e6e6e5] rounded-full flex justify-center items-center transition duration-500 hover:bg-[#a77f66] hover:text-white">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href=""
+                    class="insta-wrapper text-[#808080] size-12 border-2 border-[#e6e6e5] rounded-full flex justify-center items-center transition duration-500 hover:bg-[#a77f66] hover:text-white cursor-pointer">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href=""
+                    class="pinterest-wrapper text-[#808080] size-12 border-2 border-[#e6e6e5] rounded-full flex justify-center items-center transition duration-500 hover:bg-[#a77f66] hover:text-white cursor-pointer">
+                    <i class="fa-brands fa-pinterest-p"></i>
+                </a>
+                <a href=""
+                    class="yt-wrapper text-[#808080] size-12 border-2 border-[#e6e6e5] rounded-full flex justify-center items-center transition duration-500 hover:bg-[#a77f66] hover:text-white cursor-pointer">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+            <!-- Bottom Footer -->
+            <div class="footer-b-right w-full flex justify-end items-center gap-3">
+                <span class="font-medium text-lg text-[#a77f66] mr-3">Subscribe and get 15% discount.</span>
+                <div class="search-bar w-90 border-1 border-[#808080] rounded-full px-5 py-3">
+                    <input id="footer-search-bar" type="text" placeholder="Enter your email">
+                </div>
+                <button class="uppercase font-semibold text-white px-12 py-3 rounded-full bg-[#a77f66] btn-hover-dark cursor-pointer">Subscribe</button>
+            </div>
+        </div>
+        <!-- Copyright Area -->
+        <div class="copyright-section w-full flex justify-between items-center bg-white px-25 py-6">
+            <p class="font-semibold text-[#868686]">
+                Copyright <span class="text-xs"><i class="fa-regular fa-copyright"></i></span> 2026 by spacingtech
+            </p>
+
+            <div class="payment-methods flex">
+
+                <div class="visa-wrapper size-10">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLVQSBy78G33LhIJxgNicJHV_rG8E_j4SgBA&s" alt="visa logo">
+                </div>
+                <div class="mastercard-wrapper size-10 flex justify-center items-center">
+                    <img src="https://www.freepnglogos.com/uploads/mastercard-png/mastercard-logo-logok-15.png" alt="mastercard logo">
+                </div>
+                <div class="amex-wrapper size-10">
+                    <img src="https://cdn.iconscout.com/icon/premium/png-256-thumb/american-express-icon-svg-download-png-10312136.png" alt="amex logo">
+                    </div>
+                <div class="paypal-wrapper size-10">
+                    <img src="https://cdn.pixabay.com/photo/2018/05/08/21/29/paypal-3384015_1280.png" alt="paypal logo">
+                </div>
+                <div class="diners-club-wrapper size-10">
+                    <img src="https://static.vecteezy.com/system/resources/previews/073/953/013/non_2x/diners-club-international-ltd-logo-free-png.png" alt="dinners club logo">
+                </div>
+                <div class="discover-wrapper size-10">
+                    <img src="https://w7.pngwing.com/pngs/250/101/png-transparent-discover-financial-services-discover-card-credit-card-american-express-bank-credit-card-text-orange-logo-thumbnail.png" alt="discover logo">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
